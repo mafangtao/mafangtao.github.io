@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-11-26T14:14:12Z",
+  "updated_at": "2026-11-26T14:18:46Z",
   "data_as_of": "2026-11-25",
-  "overall": "degraded",
+  "overall": "healthy",
   "sources": {
     "coinmetrics": {
       "ok": true,
@@ -16,37 +16,29 @@
       "error": null
     },
     "bgeometrics_reserve_risk": {
-      "ok": false,
-      "latest_date": null,
-      "count": 0,
-      "error": "HTTP Error 429: ",
-      "used_cache": false
+      "ok": true,
+      "latest_date": "2026-11-25",
+      "count": 1461,
+      "error": null
     },
     "bgeometrics_sopr": {
-      "ok": false,
-      "latest_date": null,
-      "count": 0,
-      "error": "HTTP Error 429: ",
-      "used_cache": false
+      "ok": true,
+      "latest_date": "2026-11-19",
+      "count": 1455,
+      "error": null
     },
     "bgeometrics_realized_profit": {
-      "ok": false,
-      "latest_date": null,
-      "count": 0,
-      "error": "HTTP Error 429: ",
-      "used_cache": false
+      "ok": true,
+      "latest_date": "2026-11-25",
+      "count": 1461,
+      "error": null
     },
     "bgeometrics_realized_loss": {
-      "ok": false,
-      "latest_date": null,
-      "count": 0,
-      "error": "HTTP Error 429: ",
-      "used_cache": false
+      "ok": true,
+      "latest_date": "2026-11-25",
+      "count": 1461,
+      "error": null
     }
   },
-  "missing_indicators": [
-    "reserve_risk",
-    "sopr_30d",
-    "nrpl_pct"
-  ]
+  "missing_indicators": []
 }

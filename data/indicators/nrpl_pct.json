@@ -1,0 +1,1 @@
+{"id":"nrpl_pct","name":"净已实现盈亏 / 市值","en_name":"Net Realized Profit/Loss (% of MCap)","unit":"%","decimals":2,"direction":"lte","galaxy_threshold":-1.35,"galaxy_threshold_label":"≤ -1.35%","calibrated_threshold":-1.35,"prior_lows_galaxy":{"2015":-1.36,"2018":-1.56,"2022":-1.35},"prior_lows_ours":{"2015":null,"2018":null,"2022":null},"is_proxy":false,"series":[]}

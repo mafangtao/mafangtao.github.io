@@ -1,0 +1,1 @@
+{"id":"reserve_risk","name":"Reserve Risk 储备风险","en_name":"Reserve Risk","unit":"","decimals":6,"direction":"lte","galaxy_threshold":1.25,"galaxy_threshold_label":"≤ 1.25 (Galaxy 内部尺度)","calibrated_threshold":1.25,"prior_lows_galaxy":{"2015":1.15,"2018":1.14,"2022":1.25},"prior_lows_ours":{"2015":null,"2018":null,"2022":null},"is_proxy":true,"series":[]}

@@ -1,0 +1,1 @@
+{"id":"sopr_30d","name":"SOPR 30 日均值","en_name":"Spent Output Profit Ratio (30D MA)","unit":"","decimals":3,"direction":"lte","galaxy_threshold":0.983,"galaxy_threshold_label":"≤ 0.983","calibrated_threshold":0.983,"prior_lows_galaxy":{"2015":0.978,"2018":0.966,"2022":0.978},"prior_lows_ours":{"2015":null,"2018":null,"2022":null},"is_proxy":false,"series":[]}

@@ -1,0 +1,85 @@
+name: Update Data & Deploy GitHub Pages
+
+on:
+  schedule:
+    # 每日 UTC 02:15 (北京时间 10:15) 定时抓取并更新，UTC 14:15 补跑一次
+    - cron: "15 2 * * *"
+    - cron: "15 14 * * *"
+  workflow_dispatch:
+    inputs:
+      skip_fetch:
+        description: "跳过数据抓取，仅重新部署页面"
+        required: false
+        default: "false"
+        type: choice
+        options:
+          - "false"
+          - "true"
+  push:
+    branches:
+      - master
+    paths-ignore:
+      - "data/**"
+
+permissions:
+  contents: write
+  pages: write
+  id-token: write
+
+concurrency:
+  group: "pages-and-data"
+  cancel-in-progress: false
+
+jobs:
+  update-and-deploy:
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 1
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+
+      - name: Fetch and compute 13 BTC bear market indicators
+        if: ${{ github.event_name != 'push' && github.event.inputs.skip_fetch != 'true' }}
+        run: python3 scripts/fetch_data.py
+
+      - name: Commit updated data files
+        if: ${{ github.event_name != 'push' && github.event.inputs.skip_fetch != 'true' }}
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/
+          if git diff --staged --quiet; then
+            echo "No data changes to commit."
+          else
+            git commit -m "chore(data): daily BTC bear indicators update ($(date -u +%Y-%m-%d))"
+            git push origin HEAD:master
+          fi
+
+      - name: Configure GitHub Pages
+        uses: actions/configure-pages@v5
+
+      - name: Prepare static site artifact
+        run: |
+          mkdir -p _site
+          cp index.html _site/
+          cp -r styles src data _site/
+          rm -rf _site/data/cache
+          touch _site/.nojekyll
+
+      - name: Upload Pages artifact
+        uses: actions/upload-pages-artifact@v3
+        with:
+          path: "_site"
+
+      - name: Deploy to GitHub Pages
+        id: deployment
+        uses: actions/deploy-pages@v4

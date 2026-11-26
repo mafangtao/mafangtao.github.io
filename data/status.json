@@ -1,0 +1,52 @@
+{
+  "updated_at": "2026-11-26T14:14:12Z",
+  "data_as_of": "2026-11-25",
+  "overall": "degraded",
+  "sources": {
+    "coinmetrics": {
+      "ok": true,
+      "latest_date": "2026-11-25",
+      "count": 6536,
+      "error": null
+    },
+    "alternative_me_fng": {
+      "ok": true,
+      "latest_date": "2026-11-26",
+      "count": 3217,
+      "error": null
+    },
+    "bgeometrics_reserve_risk": {
+      "ok": false,
+      "latest_date": null,
+      "count": 0,
+      "error": "HTTP Error 429: ",
+      "used_cache": false
+    },
+    "bgeometrics_sopr": {
+      "ok": false,
+      "latest_date": null,
+      "count": 0,
+      "error": "HTTP Error 429: ",
+      "used_cache": false
+    },
+    "bgeometrics_realized_profit": {
+      "ok": false,
+      "latest_date": null,
+      "count": 0,
+      "error": "HTTP Error 429: ",
+      "used_cache": false
+    },
+    "bgeometrics_realized_loss": {
+      "ok": false,
+      "latest_date": null,
+      "count": 0,
+      "error": "HTTP Error 429: ",
+      "used_cache": false
+    }
+  },
+  "missing_indicators": [
+    "reserve_risk",
+    "sopr_30d",
+    "nrpl_pct"
+  ]
+}

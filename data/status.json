@@ -1,42 +1,42 @@
 {
-  "updated_at": "2026-11-28T21:46:44Z",
-  "data_as_of": "2026-11-27",
+  "updated_at": "2026-11-29T10:18:34Z",
+  "data_as_of": "2026-11-28",
   "overall": "healthy",
   "sources": {
     "coinmetrics": {
       "ok": true,
-      "latest_date": "2026-11-27",
-      "count": 6538,
+      "latest_date": "2026-11-28",
+      "count": 6539,
       "error": null
     },
     "alternative_me_fng": {
       "ok": true,
-      "latest_date": "2026-11-28",
-      "count": 3219,
+      "latest_date": "2026-11-29",
+      "count": 3220,
       "error": null
     },
     "bgeometrics_reserve_risk": {
       "ok": true,
-      "latest_date": "2026-11-27",
-      "count": 1463,
+      "latest_date": "2026-11-28",
+      "count": 1464,
       "error": null
     },
     "bgeometrics_sopr": {
       "ok": true,
-      "latest_date": "2026-11-21",
-      "count": 1457,
+      "latest_date": "2026-11-22",
+      "count": 1458,
       "error": null
     },
     "bgeometrics_realized_profit": {
       "ok": true,
-      "latest_date": "2026-11-27",
-      "count": 1463,
+      "latest_date": "2026-11-28",
+      "count": 1464,
       "error": null
     },
     "bgeometrics_realized_loss": {
       "ok": true,
-      "latest_date": "2026-11-27",
-      "count": 1463,
+      "latest_date": "2026-11-28",
+      "count": 1464,
       "error": null
     }
   },

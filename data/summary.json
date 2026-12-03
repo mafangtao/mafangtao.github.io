@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-03T00:23:53Z",
+  "generated_at": "2026-12-03T16:38:49Z",
   "data_as_of": "2026-12-02",
   "overview": {
     "btc_price": 58913.25,
@@ -25,8 +25,8 @@
     "dist_ma200w_pct": -13.9,
     "last_weekly_close_date": "2026-11-29",
     "last_weekly_close": 59675.08,
-    "realized_price": null,
-    "dist_realized_price_pct": null,
+    "realized_price": 52799.39,
+    "dist_realized_price_pct": 11.6,
     "days_below_rp_total": 0,
     "days_below_rp_consec": 0,
     "key_level_june_low": 58525.0,
@@ -80,16 +80,16 @@
       "decimals": 2,
       "direction": "lte",
       "is_proxy": false,
-      "latest_date": "2026-12-01",
-      "latest_value": 1.1277,
-      "display_value": 1.13,
+      "latest_date": "2026-12-02",
+      "latest_value": 1.1158,
+      "display_value": 1.12,
       "galaxy_threshold": 0.75,
       "galaxy_threshold_label": "≤ 0.75",
       "calibrated_threshold": 0.754,
       "met_calibrated": false,
       "met_galaxy": false,
       "status": "not_met",
-      "distance_pct": 49.6,
+      "distance_pct": 48.0,
       "last_reached_this_bear": null,
       "prior_lows_galaxy": {
         "2015": 0.56,
@@ -103,10 +103,6 @@
       },
       "anomalies": [],
       "sparkline": [
-        [
-          "2026-06-05",
-          1.1368
-        ],
         [
           "2026-06-06",
           1.1346
@@ -822,6 +818,10 @@
         [
           "2026-12-01",
           1.1277
+        ],
+        [
+          "2026-12-02",
+          1.1158
         ]
       ]
     },
@@ -839,16 +839,16 @@
       "decimals": 2,
       "direction": "lte",
       "is_proxy": false,
-      "latest_date": "2026-12-01",
-      "latest_value": 0.2184,
-      "display_value": 0.22,
+      "latest_date": "2026-12-02",
+      "latest_value": 0.1978,
+      "display_value": 0.2,
       "galaxy_threshold": -0.36,
       "galaxy_threshold_label": "≤ -0.36",
       "calibrated_threshold": -0.36,
       "met_calibrated": false,
       "met_galaxy": false,
       "status": "not_met",
-      "distance_pct": 160.7,
+      "distance_pct": 154.9,
       "last_reached_this_bear": null,
       "prior_lows_galaxy": {
         "2015": -0.6,
@@ -862,10 +862,6 @@
       },
       "anomalies": [],
       "sparkline": [
-        [
-          "2026-06-05",
-          0.2426
-        ],
         [
           "2026-06-06",
           0.2387
@@ -1581,6 +1577,10 @@
         [
           "2026-12-01",
           0.2184
+        ],
+        [
+          "2026-12-02",
+          0.1978
         ]
       ]
     },
@@ -1598,16 +1598,16 @@
       "decimals": 2,
       "direction": "lte",
       "is_proxy": false,
-      "latest_date": "2026-12-01",
-      "latest_value": 0.1133,
-      "display_value": 0.11,
+      "latest_date": "2026-12-02",
+      "latest_value": 0.1038,
+      "display_value": 0.1,
       "galaxy_threshold": -0.33,
       "galaxy_threshold_label": "≤ -0.33",
       "calibrated_threshold": -0.326,
       "met_calibrated": false,
       "met_galaxy": false,
       "status": "not_met",
-      "distance_pct": 134.7,
+      "distance_pct": 131.8,
       "last_reached_this_bear": null,
       "prior_lows_galaxy": {
         "2015": -0.77,
@@ -1621,10 +1621,6 @@
       },
       "anomalies": [],
       "sparkline": [
-        [
-          "2026-06-05",
-          0.1203
-        ],
         [
           "2026-06-06",
           0.1187
@@ -2340,6 +2336,10 @@
         [
           "2026-12-01",
           0.1133
+        ],
+        [
+          "2026-12-02",
+          0.1038
         ]
       ]
     },
@@ -2357,16 +2357,16 @@
       "decimals": 6,
       "direction": "lte",
       "is_proxy": true,
-      "latest_date": "2026-12-01",
-      "latest_value": 0.00044021,
-      "display_value": 0.00044,
+      "latest_date": "2026-12-02",
+      "latest_value": 0.00043514,
+      "display_value": 0.000435,
       "galaxy_threshold": 1.25,
       "galaxy_threshold_label": "≤ 1.25 (Galaxy 内部尺度)",
       "calibrated_threshold": 0.0004207,
       "met_calibrated": false,
       "met_galaxy": null,
       "status": "approaching",
-      "distance_pct": 4.6,
+      "distance_pct": 3.4,
       "last_reached_this_bear": null,
       "prior_lows_galaxy": {
         "2015": 1.15,
@@ -2386,10 +2386,6 @@
         }
       ],
       "sparkline": [
-        [
-          "2026-06-05",
-          0.00049441
-        ],
         [
           "2026-06-06",
           0.0004959
@@ -3105,6 +3101,10 @@
         [
           "2026-12-01",
           0.00044021
+        ],
+        [
+          "2026-12-02",
+          0.00043514
         ]
       ]
     },
@@ -6164,8 +6164,8 @@
       "decimals": 2,
       "direction": "lte",
       "is_proxy": false,
-      "latest_date": "2026-12-01",
-      "latest_value": -0.0702,
+      "latest_date": "2026-12-02",
+      "latest_value": -0.0735,
       "display_value": -0.07,
       "galaxy_threshold": -1.35,
       "galaxy_threshold_label": "≤ -1.35%",
@@ -6173,7 +6173,7 @@
       "met_calibrated": false,
       "met_galaxy": false,
       "status": "not_met",
-      "distance_pct": 78.3,
+      "distance_pct": 77.3,
       "last_reached_this_bear": "2026-02-05",
       "prior_lows_galaxy": {
         "2015": -1.36,
@@ -6187,10 +6187,6 @@
       },
       "anomalies": [],
       "sparkline": [
-        [
-          "2026-06-05",
-          -0.1247
-        ],
         [
           "2026-06-06",
           -0.0458
@@ -6906,6 +6902,10 @@
         [
           "2026-12-01",
           -0.0702
+        ],
+        [
+          "2026-12-02",
+          -0.0735
         ]
       ]
     },
@@ -6923,16 +6923,16 @@
       "decimals": 2,
       "direction": "lte",
       "is_proxy": false,
-      "latest_date": "2026-12-01",
-      "latest_value": 0.7801,
-      "display_value": 0.78,
+      "latest_date": "2026-12-02",
+      "latest_value": 0.8048,
+      "display_value": 0.8,
       "galaxy_threshold": 0.41,
       "galaxy_threshold_label": "≤ 0.41",
       "calibrated_threshold": 0.389,
       "met_calibrated": false,
       "met_galaxy": false,
       "status": "not_met",
-      "distance_pct": 100.5,
+      "distance_pct": 106.9,
       "last_reached_this_bear": null,
       "prior_lows_galaxy": {
         "2015": 0.31,
@@ -6946,10 +6946,6 @@
       },
       "anomalies": [],
       "sparkline": [
-        [
-          "2026-06-05",
-          0.608
-        ],
         [
           "2026-06-06",
           0.549
@@ -7665,6 +7661,10 @@
         [
           "2026-12-01",
           0.7801
+        ],
+        [
+          "2026-12-02",
+          0.8048
         ]
       ]
     },
@@ -8447,8 +8447,8 @@
       "decimals": 3,
       "direction": "cross",
       "is_proxy": false,
-      "latest_date": "2026-12-01",
-      "latest_value": 0.97398,
+      "latest_date": "2026-12-02",
+      "latest_value": 0.9751,
       "display_value": "Capitulating",
       "galaxy_threshold": null,
       "galaxy_threshold_label": "恢复交叉 (30D 上穿 60D)",
@@ -8456,7 +8456,7 @@
       "met_calibrated": false,
       "met_galaxy": false,
       "status": "approaching",
-      "distance_pct": -2.601826164449006,
+      "distance_pct": -2.4897014212112656,
       "last_reached_this_bear": "2026-08-26",
       "prior_lows_galaxy": {
         "2015": "恢复交叉",
@@ -8470,10 +8470,6 @@
       },
       "anomalies": [],
       "sparkline": [
-        [
-          "2026-06-05",
-          1.00449
-        ],
         [
           "2026-06-06",
           1.00322
@@ -9189,6 +9185,10 @@
         [
           "2026-12-01",
           0.97398
+        ],
+        [
+          "2026-12-02",
+          0.9751
         ]
       ]
     },

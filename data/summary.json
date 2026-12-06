@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-06T10:19:15Z",
+  "generated_at": "2026-12-06T21:55:31Z",
   "data_as_of": "2026-12-05",
   "overview": {
     "btc_price": 42835.44,
@@ -2357,17 +2357,17 @@
       "decimals": 6,
       "direction": "lte",
       "is_proxy": true,
-      "latest_date": "2026-12-04",
-      "latest_value": 0.00033625,
-      "display_value": 0.000336,
+      "latest_date": "2026-12-05",
+      "latest_value": 0.00031553,
+      "display_value": 0.000316,
       "galaxy_threshold": 1.25,
       "galaxy_threshold_label": "≤ 1.25 (Galaxy 内部尺度)",
       "calibrated_threshold": 0.0004207,
       "met_calibrated": true,
       "met_galaxy": null,
       "status": "met",
-      "distance_pct": -20.1,
-      "last_reached_this_bear": "2026-12-04",
+      "distance_pct": -25.0,
+      "last_reached_this_bear": "2026-12-05",
       "prior_lows_galaxy": {
         "2015": 1.15,
         "2018": 1.14,
@@ -2386,10 +2386,6 @@
         }
       ],
       "sparkline": [
-        [
-          "2026-06-08",
-          0.00051383
-        ],
         [
           "2026-06-09",
           0.00050284
@@ -3105,6 +3101,10 @@
         [
           "2026-12-04",
           0.00033625
+        ],
+        [
+          "2026-12-05",
+          0.00031553
         ]
       ]
     },
@@ -6164,17 +6164,17 @@
       "decimals": 2,
       "direction": "lte",
       "is_proxy": false,
-      "latest_date": "2026-12-04",
-      "latest_value": -0.5868,
-      "display_value": -0.59,
+      "latest_date": "2026-12-05",
+      "latest_value": -0.7589,
+      "display_value": -0.76,
       "galaxy_threshold": -1.35,
       "galaxy_threshold_label": "≤ -1.35%",
       "calibrated_threshold": -0.324,
       "met_calibrated": true,
       "met_galaxy": false,
       "status": "met",
-      "distance_pct": -81.1,
-      "last_reached_this_bear": "2026-12-04",
+      "distance_pct": -134.2,
+      "last_reached_this_bear": "2026-12-05",
       "prior_lows_galaxy": {
         "2015": -1.36,
         "2018": -1.56,
@@ -6187,10 +6187,6 @@
       },
       "anomalies": [],
       "sparkline": [
-        [
-          "2026-06-08",
-          -0.0232
-        ],
         [
           "2026-06-09",
           -0.052
@@ -6906,6 +6902,10 @@
         [
           "2026-12-04",
           -0.5868
+        ],
+        [
+          "2026-12-05",
+          -0.7589
         ]
       ]
     },

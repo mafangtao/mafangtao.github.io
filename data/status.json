@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-16T06:59:25Z",
+  "updated_at": "2026-12-16T13:26:52Z",
   "data_as_of": "2026-12-15",
   "overall": "healthy",
   "sources": {
@@ -17,8 +17,8 @@
     },
     "bgeometrics_reserve_risk": {
       "ok": true,
-      "latest_date": "2026-12-14",
-      "count": 1480,
+      "latest_date": "2026-12-15",
+      "count": 1481,
       "error": null
     },
     "bgeometrics_sopr": {
@@ -29,14 +29,14 @@
     },
     "bgeometrics_realized_profit": {
       "ok": true,
-      "latest_date": "2026-12-14",
-      "count": 1480,
+      "latest_date": "2026-12-15",
+      "count": 1481,
       "error": null
     },
     "bgeometrics_realized_loss": {
       "ok": true,
-      "latest_date": "2026-12-14",
-      "count": 1480,
+      "latest_date": "2026-12-15",
+      "count": 1481,
       "error": null
     }
   },

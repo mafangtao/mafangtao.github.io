@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T06:59:25Z",
+  "generated_at": "2026-12-16T13:26:52Z",
   "data_as_of": "2026-12-15",
   "overview": {
     "btc_price": 44323.17,
@@ -2357,17 +2357,17 @@
       "decimals": 6,
       "direction": "lte",
       "is_proxy": true,
-      "latest_date": "2026-12-14",
-      "latest_value": 0.00033604,
-      "display_value": 0.000336,
+      "latest_date": "2026-12-15",
+      "latest_value": 0.00032568,
+      "display_value": 0.000326,
       "galaxy_threshold": 1.25,
       "galaxy_threshold_label": "≤ 1.25 (Galaxy 内部尺度)",
       "calibrated_threshold": 0.0004207,
       "met_calibrated": true,
       "met_galaxy": null,
       "status": "met",
-      "distance_pct": -20.1,
-      "last_reached_this_bear": "2026-12-14",
+      "distance_pct": -22.6,
+      "last_reached_this_bear": "2026-12-15",
       "prior_lows_galaxy": {
         "2015": 1.15,
         "2018": 1.14,
@@ -2386,10 +2386,6 @@
         }
       ],
       "sparkline": [
-        [
-          "2026-06-18",
-          0.00050968
-        ],
         [
           "2026-06-19",
           0.00051429
@@ -3105,6 +3101,10 @@
         [
           "2026-12-14",
           0.00033604
+        ],
+        [
+          "2026-12-15",
+          0.00032568
         ]
       ]
     },
@@ -6164,16 +6164,16 @@
       "decimals": 2,
       "direction": "lte",
       "is_proxy": false,
-      "latest_date": "2026-12-14",
-      "latest_value": -0.1415,
-      "display_value": -0.14,
+      "latest_date": "2026-12-15",
+      "latest_value": -0.2043,
+      "display_value": -0.2,
       "galaxy_threshold": -1.35,
       "galaxy_threshold_label": "≤ -1.35%",
       "calibrated_threshold": -0.324,
       "met_calibrated": false,
       "met_galaxy": false,
       "status": "approaching",
-      "distance_pct": 56.3,
+      "distance_pct": 36.9,
       "last_reached_this_bear": "2026-12-11",
       "prior_lows_galaxy": {
         "2015": -1.36,
@@ -6187,10 +6187,6 @@
       },
       "anomalies": [],
       "sparkline": [
-        [
-          "2026-06-18",
-          -0.044
-        ],
         [
           "2026-06-19",
           -0.0298
@@ -6906,6 +6902,10 @@
         [
           "2026-12-14",
           -0.1415
+        ],
+        [
+          "2026-12-15",
+          -0.2043
         ]
       ]
     },
